@@ -1,5 +1,4 @@
-# The validation result file
-The `dva validate` command generates a log of particular test and stage results events as a stream of `YAML` dictionary objects. The stream can be processed later on by other `dva` commands or as necessary.
+The `dva validate` command generates a log of particular validation test- and stage- result events as a stream of `YAML` dictionary objects. The stream can be processed later on by other `dva` commands or as necessary.
 In fact, internally the validation itself is a stream of events/validation-stages:
 * expand/augment data, test cases and cloud access credentials
 * instantiate images
@@ -7,8 +6,7 @@ In fact, internally the validation itself is a stream of events/validation-stage
 * execute test cases on all instances of all images
 * terminate instances 
 
-Sample test result event
-------------------------
+## Sample test result event
 	- ami: ami-ccba1fbb
 	  arch: x86_64
 	  cloud: ec2
@@ -33,8 +31,7 @@ Sample test result event
 	  version: '6.5'
 	  virtualization: paravirtual
 
-Fields
-------
+## Fields
 * ami/image details; metadata: ami, arch, cloud, cloudhwname, cpu, access, memory, product, region, version virtualization, 
 * instance details: hostname, id 
 * validation stage: stage_exception, stage_name, stage_result
