@@ -1,2 +1,3 @@
-# Welcome to the [dva](https://github.com/RedHatQE/dva/) wiki!
-These pages should describe `dva` use-cases and configuration details.
+# [dva](https://github.com/RedHatQE/dva/) Wiki
+
+Please use context on the right to navigate for information you are looking for.
