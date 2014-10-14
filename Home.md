@@ -1,3 +1,3 @@
 # [dva](https://github.com/RedHatQE/dva/) Wiki
 
-Please use context on the right to navigate for information you are looking for.
+Please use contents on the right to navigate for information you are looking for.
